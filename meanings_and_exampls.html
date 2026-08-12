@@ -1,0 +1,467 @@
+<section class="models is-open">
+    <h4><button aria-expanded="true" class="models-control"><span>Schemas</span><svg width="20" height="20"
+                aria-hidden="true" focusable="false">
+                <use xlink:href="#large-arrow-up"></use>
+            </svg></button></h4>
+    <div class="no-margin"><!-- react-text: 2969 --> <!-- /react-text -->
+        <div id="model-Ack" class="model-container" data-name="Ack"><span
+                class="models-jump-to-path"><!-- react-empty: 2972 --></span><span class="model-box">
+                <div class="model-box"><span class="model"><span class=""><button aria-expanded="true"
+                                class="model-box-control"><span class="pointer"><span class="model-title"><span
+                                            class="model-title__text">Ack</span></span></span><span
+                                    class="model-toggle"></span></button><span class="brace-open object">{</span><span
+                                class="inner-object">
+                                <table class="model">
+                                    <tbody>
+                                        <tr class="description">
+                                            <td>description:</td>
+                                            <td>
+                                                <div class="renderedMarkdown">
+                                                    <p>Describes the acknowledgement sent in response to an API call. If
+                                                        the implementation uses HTTP/S, then Ack must be returned in the
+                                                        same session. Every API call to a BPP must be responded to with
+                                                        an Ack whether the BPP intends to respond with a callback or
+                                                        not. This has one property called <code>status</code> that
+                                                        indicates the status of the Acknowledgement.</p>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3660 -->status<!-- /react-text --></td>
+                                            <td><span class="model"><span class="prop"><span
+                                                            class="prop-type">string</span>
+                                                        <div class="renderedMarkdown">
+                                                            <p>The status of the acknowledgement. If the request passes
+                                                                the validation criteria of the BPP, then this is set to
+                                                                ACK. If a BPP responds with status = <code>ACK</code> to
+                                                                a request, it is required to respond with a callback. If
+                                                                the request fails the validation criteria, then this is
+                                                                set to NACK. Additionally, if a BPP does not intend to
+                                                                respond with a callback even after the request meets the
+                                                                validation criteria, it should set this value to
+                                                                <code>NACK</code>.
+                                                            </p>
+                                                        </div><span
+                                                            class="prop-enum"><!-- react-text: 3667 -->Enum:<!-- /react-text --><br><span
+                                                                class=""><button aria-expanded="false"
+                                                                    class="model-box-control"><span
+                                                                        class="model-toggle collapsed"></span><span><span><!-- react-text: 3674 -->Array
+                                                                            [
+                                                                            <!-- /react-text --><!-- react-text: 3675 -->2<!-- /react-text --><!-- react-text: 3676 -->
+                                                                            ]<!-- /react-text --></span></span></button></span></span>
+                                                    </span></span></td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3679 -->tags<!-- /react-text --></td>
+                                            <td><span class="model"><span class=""><button aria-expanded="false"
+                                                            class="model-box-control"><span
+                                                                class="model-toggle collapsed"></span><span>[...]</span></button></span></span>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </span><span class="brace-close">}</span></span></span></div>
+            </span></div>
+        <div id="model-AddOn" class="model-container" data-name="AddOn"><span
+                class="models-jump-to-path"><!-- react-empty: 2982 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">AddOn</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Address" class="model-container" data-name="Address"><span
+                class="models-jump-to-path"><!-- react-empty: 2992 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Address</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Agent" class="model-container" data-name="Agent"><span
+                class="models-jump-to-path"><!-- react-empty: 3002 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Agent</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Authorization" class="model-container" data-name="Authorization"><span
+                class="models-jump-to-path"><!-- react-empty: 3012 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Authorization</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Billing" class="model-container" data-name="Billing"><span
+                class="models-jump-to-path"><!-- react-empty: 3022 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Billing</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Cancellation" class="model-container" data-name="Cancellation"><span
+                class="models-jump-to-path"><!-- react-empty: 3032 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Cancellation</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-CancellationTerm" class="model-container" data-name="CancellationTerm"><span
+                class="models-jump-to-path"><!-- react-empty: 3042 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">CancellationTerm</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Catalog" class="model-container" data-name="Catalog"><span
+                class="models-jump-to-path"><!-- react-empty: 3052 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Catalog</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Category" class="model-container" data-name="Category"><span
+                class="models-jump-to-path"><!-- react-empty: 3062 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Category</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Circle" class="model-container" data-name="Circle"><span
+                class="models-jump-to-path"><!-- react-empty: 3072 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Circle</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-City" class="model-container" data-name="City"><span
+                class="models-jump-to-path"><!-- react-empty: 3082 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">City</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Contact" class="model-container" data-name="Contact"><span
+                class="models-jump-to-path"><!-- react-empty: 3092 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Contact</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Context" class="model-container" data-name="Context"><span
+                class="models-jump-to-path"><!-- react-empty: 3102 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Context</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Country" class="model-container" data-name="Country"><span
+                class="models-jump-to-path"><!-- react-empty: 3112 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Country</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Credential" class="model-container" data-name="Credential"><span
+                class="models-jump-to-path"><!-- react-empty: 3122 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Credential</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Customer" class="model-container" data-name="Customer"><span
+                class="models-jump-to-path"><!-- react-empty: 3132 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Customer</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-DecimalValue" class="model-container" data-name="DecimalValue"><span
+                class="models-jump-to-path"><!-- react-empty: 3142 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">DecimalValue</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Descriptor" class="model-container" data-name="Descriptor"><span
+                class="models-jump-to-path"><!-- react-empty: 3152 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Descriptor</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Domain" class="model-container" data-name="Domain"><span
+                class="models-jump-to-path"><!-- react-empty: 3162 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Domain</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Duration" class="model-container" data-name="Duration"><span
+                class="models-jump-to-path"><!-- react-empty: 3172 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Duration</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Error" class="model-container" data-name="Error"><span
+                class="models-jump-to-path"><!-- react-empty: 3182 --></span><span class="model-box">
+                <div class="model-box"><span class="model"><span class=""><button aria-expanded="true"
+                                class="model-box-control"><span class="pointer"><span class="model-title"><span
+                                            class="model-title__text">Error</span></span></span><span
+                                    class="model-toggle"></span></button><span class="brace-open object">{</span><span
+                                class="inner-object">
+                                <table class="model">
+                                    <tbody>
+                                        <tr class="description">
+                                            <td>description:</td>
+                                            <td>
+                                                <div class="renderedMarkdown">
+                                                    <p>Describes an error object that is returned by a BAP, BPP or BG as
+                                                        a response or callback to an action by another network
+                                                        participant. This object is sent when any request received by a
+                                                        network participant is unacceptable. This object can be sent
+                                                        either during Ack or with the callback.</p>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3202 -->code<!-- /react-text --></td>
+                                            <td><span class="model"><span class="prop"><span
+                                                            class="prop-type">string</span>
+                                                        <div class="renderedMarkdown">
+                                                            <p>Standard error code. For full list of error codes, refer
+                                                                to
+                                                                docs/protocol-drafts/BECKN-005-ERROR-CODES-DRAFT-01.md
+                                                                of this repo"</p>
+                                                        </div>
+                                                    </span></span></td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3210 -->paths<!-- /react-text --></td>
+                                            <td><span class="model"><span class="prop"><span
+                                                            class="prop-type">string</span>
+                                                        <div class="renderedMarkdown">
+                                                            <p>Path to json schema generating the error. Used only
+                                                                during json schema validation errors</p>
+                                                        </div>
+                                                    </span></span></td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3218 -->message<!-- /react-text --></td>
+                                            <td><span class="model"><span class="prop"><span
+                                                            class="prop-type">string</span>
+                                                        <div class="renderedMarkdown">
+                                                            <p>Human readable message describing the error. Used mainly
+                                                                for logging. Not recommended to be shown to the user.
+                                                            </p>
+                                                        </div>
+                                                    </span></span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </span><span class="brace-close">}</span></span></span></div>
+            </span></div>
+        <div id="model-Fee" class="model-container" data-name="Fee"><span
+                class="models-jump-to-path"><!-- react-empty: 3227 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Fee</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Form" class="model-container" data-name="Form"><span
+                class="models-jump-to-path"><!-- react-empty: 3237 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Form</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Fulfillment" class="model-container" data-name="Fulfillment"><span
+                class="models-jump-to-path"><!-- react-empty: 3247 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Fulfillment</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-FulfillmentState" class="model-container" data-name="FulfillmentState"><span
+                class="models-jump-to-path"><!-- react-empty: 3257 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">FulfillmentState</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Gps" class="model-container" data-name="Gps"><span
+                class="models-jump-to-path"><!-- react-empty: 3267 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Gps</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Image" class="model-container" data-name="Image"><span
+                class="models-jump-to-path"><!-- react-empty: 3277 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Image</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Intent" class="model-container" data-name="Intent"><span
+                class="models-jump-to-path"><!-- react-empty: 3287 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Intent</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-ItemQuantity" class="model-container" data-name="ItemQuantity"><span
+                class="models-jump-to-path"><!-- react-empty: 3297 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">ItemQuantity</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Item" class="model-container" data-name="Item"><span
+                class="models-jump-to-path"><!-- react-empty: 3307 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Item</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Location" class="model-container" data-name="Location"><span
+                class="models-jump-to-path"><!-- react-empty: 3317 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Location</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-MediaFile" class="model-container" data-name="MediaFile"><span
+                class="models-jump-to-path"><!-- react-empty: 3327 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">MediaFile</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Offer" class="model-container" data-name="Offer"><span
+                class="models-jump-to-path"><!-- react-empty: 3337 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Offer</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Option" class="model-container" data-name="Option"><span
+                class="models-jump-to-path"><!-- react-empty: 3347 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Option</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Order" class="model-container" data-name="Order"><span
+                class="models-jump-to-path"><!-- react-empty: 3357 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Order</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Organization" class="model-container" data-name="Organization"><span
+                class="models-jump-to-path"><!-- react-empty: 3367 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Organization</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Payment" class="model-container" data-name="Payment"><span
+                class="models-jump-to-path"><!-- react-empty: 3377 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Payment</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Person" class="model-container" data-name="Person"><span
+                class="models-jump-to-path"><!-- react-empty: 3387 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Person</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Price" class="model-container" data-name="Price"><span
+                class="models-jump-to-path"><!-- react-empty: 3397 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Price</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Provider" class="model-container" data-name="Provider"><span
+                class="models-jump-to-path"><!-- react-empty: 3407 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Provider</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Quotation" class="model-container" data-name="Quotation"><span
+                class="models-jump-to-path"><!-- react-empty: 3417 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Quotation</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Rating" class="model-container" data-name="Rating"><span
+                class="models-jump-to-path"><!-- react-empty: 3427 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Rating</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Region" class="model-container" data-name="Region"><span
+                class="models-jump-to-path"><!-- react-empty: 3437 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Region</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-ReplacementTerm" class="model-container" data-name="ReplacementTerm"><span
+                class="models-jump-to-path"><!-- react-empty: 3447 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">ReplacementTerm</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-ReturnTerm" class="model-container" data-name="ReturnTerm"><span
+                class="models-jump-to-path"><!-- react-empty: 3457 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">ReturnTerm</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Scalar" class="model-container" data-name="Scalar"><span
+                class="models-jump-to-path"><!-- react-empty: 3467 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Scalar</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Schedule" class="model-container" data-name="Schedule"><span
+                class="models-jump-to-path"><!-- react-empty: 3477 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Schedule</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-State" class="model-container" data-name="State"><span
+                class="models-jump-to-path"><!-- react-empty: 3487 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">State</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Stop" class="model-container" data-name="Stop"><span
+                class="models-jump-to-path"><!-- react-empty: 3497 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Stop</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Support" class="model-container" data-name="Support"><span
+                class="models-jump-to-path"><!-- react-empty: 3507 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Support</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Tag" class="model-container" data-name="Tag"><span
+                class="models-jump-to-path"><!-- react-empty: 3517 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Tag</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-TagGroup" class="model-container" data-name="TagGroup"><span
+                class="models-jump-to-path"><!-- react-empty: 3527 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">TagGroup</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Time" class="model-container" data-name="Time"><span
+                class="models-jump-to-path"><!-- react-empty: 3537 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Time</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Tracking" class="model-container" data-name="Tracking"><span
+                class="models-jump-to-path"><!-- react-empty: 3547 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Tracking</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-Vehicle" class="model-container" data-name="Vehicle"><span
+                class="models-jump-to-path"><!-- react-empty: 3557 --></span><span class="model-box"><button
+                    aria-expanded="false" class="model-box-control"><span class="pointer"><span class="model-box"><span
+                                class="model model-title">Vehicle</span></span></span><span
+                        class="model-toggle collapsed"></span><span> </span></button></span></div>
+        <div id="model-XInput" class="model-container" data-name="XInput"><span
+                class="models-jump-to-path"><!-- react-empty: 3567 --></span><span class="model-box">
+                <div class="model-box"><span class="model"><span class=""><button aria-expanded="true"
+                                class="model-box-control"><span class="pointer"><span class="model-title"><span
+                                            class="model-title__text">XInput</span></span></span><span
+                                    class="model-toggle"></span></button><span class="brace-open object">{</span><span
+                                class="inner-object">
+                                <table class="model">
+                                    <tbody>
+                                        <tr class="description">
+                                            <td>description:</td>
+                                            <td>
+                                                <div class="renderedMarkdown">
+                                                    <p>Contains any additional or extended inputs required to confirm an
+                                                        order. This is typically a Form Input. Sometimes, selection of
+                                                        catalog elements is not enough for the BPP to confirm an order.
+                                                        For example, to confirm a flight ticket, the airline requires
+                                                        details of the passengers along with information on baggage,
+                                                        identity, in addition to the class of ticket. Similarly, a
+                                                        logistics company may require details on the nature of shipment
+                                                        in order to confirm the shipping. A recruiting firm may require
+                                                        additional details on the applicant in order to confirm a job
+                                                        application. For all such purposes, the BPP can choose to send
+                                                        this object attached to any object in the catalog that is
+                                                        required to be sent while placing the order. This object can
+                                                        typically be sent at an item level or at the order level. The
+                                                        item level XInput will override the Order level XInput as it
+                                                        indicates a special requirement of information for that
+                                                        particular item. Hence the BAP must render a separate form for
+                                                        the Item and another form at the Order level before
+                                                        confirmation.</p>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3587 -->head<!-- /react-text --></td>
+                                            <td><span class="model"><span class=""><button aria-expanded="false"
+                                                            class="model-box-control"><span
+                                                                class="model-toggle collapsed"></span><span><span><span>{</span><!-- react-text: 3596 -->...<!-- /react-text --><span>}</span><!-- react-text: 3598 --><!-- /react-text --></span></span></button></span></span>
+                                            </td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3601 -->form<!-- /react-text --></td>
+                                            <td><span class="model"><span class=""><button aria-expanded="false"
+                                                            class="model-box-control"><span class="pointer"><span
+                                                                    class="model-title"><span
+                                                                        class="model-hint">#/components/schemas/Form</span><span
+                                                                        class="model-title__text">Form</span></span></span><span
+                                                                class="model-toggle collapsed"></span><span><span><span>{</span><!-- react-text: 3614 -->...<!-- /react-text --><span>}</span><span
+                                                                        class="model-jump-to-path"><!-- react-empty: 3617 --></span></span></span></button></span></span>
+                                            </td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3620 -->form_response<!-- /react-text --></td>
+                                            <td><span class="model"><span class=""><button aria-expanded="false"
+                                                            class="model-box-control"><span
+                                                                class="model-toggle collapsed"></span><span><span><span>{</span><!-- react-text: 3629 -->...<!-- /react-text --><span>}</span><!-- react-text: 3631 --><!-- /react-text --></span></span></button></span></span>
+                                            </td>
+                                        </tr>
+                                        <tr class="property-row">
+                                            <td><!-- react-text: 3634 -->required<!-- /react-text --></td>
+                                            <td><span class="model"><span class="prop"><span
+                                                            class="prop-type">boolean</span>
+                                                        <div class="renderedMarkdown">
+                                                            <p>Indicates whether the form data is mandatorily required
+                                                                by the BPP to confirm the order.</p>
+                                                        </div>
+                                                    </span></span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </span><span class="brace-close">}</span></span></span></div>
+            </span></div><!-- react-text: 3641 --> <!-- /react-text -->
+    </div>
+</section>
