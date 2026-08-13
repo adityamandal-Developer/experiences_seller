@@ -2,7 +2,7 @@ import express, { type Request, type Response } from "express";
 import { ZodError } from "zod";
 import { env } from "./config/env.js";
 import { createRedis } from "./config/redis.js";
-import { enqueueInbound } from "./queues/index.js";
+import { callbackQueue, confirmQueue, enqueueInbound, initQueue, searchQueue, selectQueue, statusQueue } from "./queues/index.js";
 import { formatZodMessage, formatZodPaths, validateInbound } from "./schemas/inbound.js";
 import { acquireRequestLock } from "./services/idempotency.service.js";
 import { checkRateLimit } from "./services/rate-limit.service.js";
@@ -10,6 +10,9 @@ import { logInboundRequest, markRequestFailed } from "./services/request-log.ser
 import type { BecknAction, BecknContext } from "./types/beckn.js";
 import { ack, nack, protocolError } from "./utils/beckn.js";
 import { logger } from "./utils/logger.js";
+import { ExpressAdapter } from "@bull-board/express";
+import { createBullBoard } from "@bull-board/api";
+import { BullMQAdapter } from "@bull-board/api/bullMQAdapter";
 
 const actions: BecknAction[] = ["search", "select", "init", "confirm", "status"];
 
@@ -30,6 +33,19 @@ function hasSignature(request: Request): boolean {
 export function createServer(): express.Express {
   const app = express();
   const redis = createRedis();
+  const serverAdapter = new ExpressAdapter();
+  serverAdapter.setBasePath("/admin/queues");
+  createBullBoard({
+    queues: [
+      new BullMQAdapter(searchQueue),
+      new BullMQAdapter(selectQueue),
+      new BullMQAdapter(initQueue),
+      new BullMQAdapter(confirmQueue),
+      new BullMQAdapter(statusQueue),
+      new BullMQAdapter(callbackQueue)
+    ],
+    serverAdapter
+  });
   app.disable("x-powered-by");
   app.use(express.json({ limit: "1mb", type: "application/json" }));
 
@@ -61,11 +77,10 @@ export function createServer(): express.Express {
         });
         if (isNew) {
           try {
-            console.log(`enqueueing job with id ${requestLogId}`)
+
             await enqueueInbound({ action, context, message: payload.message, requestLogId });
-            console.log(`job ${requestLogId} enqueued successfully`)
           } catch (error) {
-            console.log(`job ${requestLogId} failed while enqueueing, setting it as failed ${error}`)
+
             await markRequestFailed(requestLogId, error);
             throw error;
           }
@@ -89,6 +104,7 @@ export function createServer(): express.Express {
     console.log(JSON.stringify(request.body, null, 2));
     response.status(200).json(ack());
   })
+  app.use("/admin/queues", serverAdapter.getRouter());
   app.use((_request, response) => response.status(404).json(nack(protocolError("40400", "Unknown protocol route"))));
   return app;
 }

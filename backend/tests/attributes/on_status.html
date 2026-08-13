@@ -1,0 +1,1666 @@
+<table id="tableset">
+    <tbody>
+        <tr>
+            <th>Attribute Path</th>
+            <th>Required</th>
+            <th>Usage</th>
+            <th>Owner</th>
+            <th>Type</th>
+            <th>Description</th>
+        </tr>
+    </tbody>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.location.country.code</td>
+        <td>Mandatory</td>
+        <td>IND</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes country code as per ISO 3166-1 and ISO 3166-2 format</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.location.city.code</td>
+        <td>Mandatory</td>
+        <td>*</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the city code this location is, or is located within</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.domain</td>
+        <td>Mandatory</td>
+        <td>ONDC:FIS13</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes domain code that is relevant to this transaction context</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.timestamp</td>
+        <td>Mandatory</td>
+        <td>2023-03-23T04:41:16Z</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes tme of request generation in RFC3339 format</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.bap_id</td>
+        <td>Mandatory</td>
+        <td>fis.test.bap.io</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes subscriber ID of the BAP</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.transaction_id</td>
+        <td>Mandatory</td>
+        <td>6743e9e2</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes a unique value which persists across all API calls</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.message_id</td>
+        <td>Mandatory</td>
+        <td>13ba8018f176</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes a unique value which persists during a request / callback cycle.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.version</td>
+        <td>Mandatory</td>
+        <td>2.0.0</td>
+        <td>BAP</td>
+        <td>integer</td>
+        <td>Describes the version of transaction protocol being used by the sender.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.action</td>
+        <td>Mandatory</td>
+        <td>on_init</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the Beckn protocol method being called by the sender and executed at the receiver.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.bap_uri</td>
+        <td>Mandatory</td>
+        <td>https://fis.test.bap.io/</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes subscriber URL of the BAP for accepting callbacks from BPPs.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.ttl</td>
+        <td>Mandatory</td>
+        <td>PT30S</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the duration in ISO8601 format after timestamp for which this message holds valid</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.bpp_id</td>
+        <td>Mandatory</td>
+        <td>fis.test.bpp.io</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes subscriber ID of the BPP</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>context.bpp_uri</td>
+        <td>Mandatory</td>
+        <td>https://fis.test.bpp.io/</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes subscriber URL of the BPP for accepting calls from BAPs.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.id</td>
+        <td>Mandatory</td>
+        <td>5r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the order id</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.status</td>
+        <td>Mandatory</td>
+        <td>ACTIVE</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the order status</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.id</td>
+        <td>Mandatory</td>
+        <td>1r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes unique id of item</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.quantity.selected.count</td>
+        <td>optional</td>
+        <td>1</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the selected count</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.descriptor.name</td>
+        <td>Mandatory</td>
+        <td>Adult-Ticket Culture &amp; Heritage Item</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes name of item</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.descriptor.code</td>
+        <td>Mandatory</td>
+        <td>ENTRY_PASS</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes code of item</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.descriptor.short_desc</td>
+        <td>optional</td>
+        <td>Ticket for Qutab Minar</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes short_desc of item</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.descriptor.long_desc</td>
+        <td>optional</td>
+        <td>This ticket grants entry to the Qutab Minar.</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes long_desc of item</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.descriptor.images.url</td>
+        <td>Mandatory</td>
+        <td>https://api.unreserved-entry-pass.com/sites/default/files/event/logo/event_logo_2.png</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes images url for item</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.descriptor.images.size_type</td>
+        <td>Mandatory</td>
+        <td>xs</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes images type for item</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.location_ids</td>
+        <td>optional</td>
+        <td>13r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes lcoation id</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.category_ids</td>
+        <td>optional</td>
+        <td>c3r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes category id</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.price.value</td>
+        <td>optional</td>
+        <td>350</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes price value</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.price.currency</td>
+        <td>optional</td>
+        <td>350</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes price currency</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.time.label</td>
+        <td>optional</td>
+        <td>VALIDITY</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes time label</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.time.duration</td>
+        <td>optional</td>
+        <td>P2D</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes time duration</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.fulfillment_ids</td>
+        <td>optional</td>
+        <td>cs3r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes fulfillments id assoicated to an item.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.add_ons.descriptor.name</td>
+        <td>optional</td>
+        <td>Audio Assistance</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes add_ons name.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.add_ons.price.value</td>
+        <td>optional</td>
+        <td>100</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes add_ons price value.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.add_ons.price.currency</td>
+        <td>optional</td>
+        <td>INR</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes add_ons price currency.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.add_ons.id</td>
+        <td>optional</td>
+        <td>2r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the add_ons id</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.add_ons.quantity.selected.count</td>
+        <td>optional</td>
+        <td>2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the add_ons selected count</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.tags.FARE_POLICY</td>
+        <td>optional</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>object</td>
+        <td>Describes fair policy tag group</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.tags.FARE_POLICY.list.MIN_AGE</td>
+        <td>optional</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes min_age tag</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.tags.FARE_POLICY.list.MAX_AGE</td>
+        <td>optional</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes max_age tag</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.tags.FARE_POLICY.list.GENDER</td>
+        <td>optional</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes gender tag</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.tags.FARE_POLICY.list.NATIONALITY</td>
+        <td>optional</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes nationality tag</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.tags.INCLUSIONS</td>
+        <td>optional</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>object</td>
+        <td>Describes inclusion tag group</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.items.tags.EXCLUSIONS</td>
+        <td>optional</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>object</td>
+        <td>Describes exclusion tag group</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.id</td>
+        <td>mandatory</td>
+        <td>83r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes unique id of fulfillment</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.type</td>
+        <td>mandatory</td>
+        <td>VISIT</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes type of fulfillment</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.type</td>
+        <td>mandatory</td>
+        <td>START</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes type of stop</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.instructions.additional_desc.url</td>
+        <td>optional</td>
+        <td>https://api.unreserved-entry-pass.com/sites/additional-info</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes additional_desc url</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.instructions.additional_desc.content_type</td>
+        <td>optional</td>
+        <td>text/plain</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes additional_desc mime type</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.time.timestamp</td>
+        <td>optional</td>
+        <td>2024-06-28T05:00:16.000Z</td>
+        <td>BAP/BPP</td>
+        <td>string</td>
+        <td>Describes time for fulfillments</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.authorization.type</td>
+        <td>mandatory</td>
+        <td>QR</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the authorization type</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.authorization.token</td>
+        <td>mandatory</td>
+        <td>iVBORw0KGgoAAAANSUhEUg</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the authorization token</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.authorization.valid_to</td>
+        <td>mandatory</td>
+        <td>2024-06-30T05:00:16.000Z</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the authorization token valid timestamp</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.stops.authorization.status</td>
+        <td>mandatory</td>
+        <td>UNCLAIMED</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the authorization token status</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.agent.organization.contact.phone</td>
+        <td>optional</td>
+        <td>-9999999908</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes organization contact for fulfillments</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.agent.organization.contact.email</td>
+        <td>optional</td>
+        <td>john.doe@example.com</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes organization email for fulfillments</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.fulfillments.vehicle.category</td>
+        <td>mandatory</td>
+        <td>SITE</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes vehicle category for fulfillments</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.id</td>
+        <td>Mandatory</td>
+        <td>8vr3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the provider Id</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.descriptor.name</td>
+        <td>Mandatory</td>
+        <td>India tourism</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the provider name</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.descriptor.images.url</td>
+        <td>Mandatory</td>
+        <td>https://www.abcinsurance.com/content/dam/abc/india/assets/images/header/logo.png</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes images for provider</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.descriptor.images.size_type</td>
+        <td>Mandatory</td>
+        <td>xs</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes images size type for provider</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.descriptor.short_desc</td>
+        <td>optional</td>
+        <td>Online ticket booking service</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes short description of the of provider</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.locations.id</td>
+        <td>Mandatory</td>
+        <td>4r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes provider locations unique id</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.locations.gps</td>
+        <td>Mandatory</td>
+        <td>28.524596, 77.185577</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes provider gps locations </td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.locations.city.code</td>
+        <td>Mandatory</td>
+        <td>std:011</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes city code for location</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.locations.descriptor.name</td>
+        <td>Mandatory</td>
+        <td>Qutab Minar</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes provider locations descriptor</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.locations.descriptor.short_desc</td>
+        <td>optional</td>
+        <td>Seth Sarai, Mehrauli, New Delhi, Delhi.</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes provider's short description</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.locations.descriptor.additional_desc.url</td>
+        <td>optional</td>
+        <td>https://api.unreserved-entry-pass.com/sites/additional-info</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes url for additional desc</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.provider.locations.descriptor.additional_desc.content_type</td>
+        <td>optional</td>
+        <td>text/plain</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes content type for additional desc</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.cancellation_terms.external_ref.mimetype</td>
+        <td>optional</td>
+        <td>text/html</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes mimetype for cancellation_terms</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.cancellation_terms.external_ref.url</td>
+        <td>optional</td>
+        <td>https://api.unreserved-entry-pass.com/beckn/tnc.html</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes url for cancellation_terms, share this or other cancellation attributes.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.cancellation_terms.cancellation_fee.percentage</td>
+        <td>optional</td>
+        <td>10</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes cancellation fee percentage, share this or other cancellation attributes.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.cancellation_terms.fulfillment_state.descriptor.code</td>
+        <td>optional</td>
+        <td>CONFIRMED</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes cancellation descriptor code, share this or other cancellation attributes.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.cancellation_terms.cancel_by.label</td>
+        <td>optional</td>
+        <td>DURATION</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes cancel by label, share this or other cancellation attributes.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.cancellation_terms.cancel_by.duration</td>
+        <td>optional</td>
+        <td>PT1H30M</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes cancel_by duration, share this or other cancellation attributes.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.cancellation_terms.cancellation_eligible</td>
+        <td>Mandatory</td>
+        <td>true</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes cancellation_eligible</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.replacement_terms.external_ref.mimetype</td>
+        <td>Mandatory</td>
+        <td>text/html</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes mimetype for cancellation_terms</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.replacement_terms.external_ref.url</td>
+        <td>Mandatory</td>
+        <td>https://api.unreserved-entry-pass/beckn/replacement.html</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes url for cancellation_terms</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.title</td>
+        <td>mandatory</td>
+        <td>BASE_FARE</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes breakup title</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.item.id</td>
+        <td>optional</td>
+        <td>1r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes item id for breakup</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.item.price.value</td>
+        <td>optional</td>
+        <td>100</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes item price value.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.item.price.currency</td>
+        <td>optional</td>
+        <td>INR</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes item price currency.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.item.quantity.selected.count</td>
+        <td>optional</td>
+        <td>2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the item selected count</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.item.add_ons.id</td>
+        <td>optional</td>
+        <td>5r3e9e2</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes add_ons id for breakup</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.price.currency</td>
+        <td>mandatory</td>
+        <td>INR</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes item price currency.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.breakup.price.value</td>
+        <td>mandatory</td>
+        <td>400</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes item price currency.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.price.value</td>
+        <td>mandatory</td>
+        <td>400</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes item price currency.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.quote.price.currency</td>
+        <td>mandatory</td>
+        <td>INR</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes item price currency.</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.payments.collected_by</td>
+        <td>mandatory</td>
+        <td>BAP</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the payment collector</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.payments.status</td>
+        <td>mandatory</td>
+        <td>NOT-PAID</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the payment status</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.payments.type</td>
+        <td>mandatory</td>
+        <td>PRE-ORDER</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the payment type</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.payments.params.amount</td>
+        <td>mandatory</td>
+        <td>700</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the payment amount</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.payments.params.currency</td>
+        <td>mandatory</td>
+        <td>INR</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the payment currency</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.payments.params.transaction_id</td>
+        <td>mandatory</td>
+        <td>61b4be7e-d85c-456a-99e5-ce3d83b</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the payment transaction id</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BAP_TERMS</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BAP</td>
+        <td>object</td>
+        <td>Describes bap terms tag group</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BAP_TERMS.list.BUYER_FINDER_FEES_PERCENTAGE</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes buyer finder fee percentage</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BAP_TERMS.list.BUYER_FINDER_FEES_TYPE</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes buyer finder fee type</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BAP_TERMS.list.STATIC_TERMS</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the static terms</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BAP_TERMS.list.SETTLEMENT_BASIS</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the settlement basis </td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BAP_TERMS.list.SETTLEMENT_WINDOW</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the settlement window</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BAP</td>
+        <td>object</td>
+        <td>Describes bpp terms tag group</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.BUYER_FINDER_FEES_PERCENTAGE</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes buyer finder fee percentage</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.BUYER_FINDER_FEES_TYPE</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes buyer finder fee type</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.STATIC_TERMS</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the static terms</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.MANDATORY_ARBITRATION</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the mandatory arbitration</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.COURT_JURISDICTION</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the court jurisdiction</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.DELAY_INTEREST</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the delay interest</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.SETTLEMENT_AMOUNT</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the settlement amount</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.SETTLEMENT_TYPE</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the settlement type</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.SETTLEMENT_BANK_CODE</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the settlement bank code</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.tags.BPP_TERMS.list.SETTLEMENT_BANK_ACCOUNT_NUMBER</td>
+        <td>mandatory</td>
+        <td>--</td>
+        <td>BPP</td>
+        <td>string</td>
+        <td>Describes the settlement bank account number</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.billing.name</td>
+        <td>optional</td>
+        <td>john.doe</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the billing name</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.billing.email</td>
+        <td>optional</td>
+        <td>john.doe@example.com</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the billing email</td>
+    </tr>
+    <tr class="test" style="word-break: break-all;">
+        <td>message.order.billing.phone</td>
+        <td>optional</td>
+        <td>-9897867473</td>
+        <td>BAP</td>
+        <td>string</td>
+        <td>Describes the billing phone</td>
+    </tr>
+</table>
+
+
+
+
+<!-- example json -->
+<script>
+    const on_status = {
+        "context": {
+            "location": {
+                "country": {
+                    "code": "IND"
+                },
+                "city": {
+                    "code": "std:011"
+                }
+            },
+            "domain": "ONDC:TRV14",
+            "timestamp": "2024-06-26T04:53:26.000Z",
+            "bap_id": "api.example-bap.com",
+            "transaction_id": "cf7bb367-c820-4bc9-9be8-f548e0bbf222",
+            "message_id": "6d287e01-59bc-4c6d-b0ab-e07649eae6b2",
+            "version": "2.0.0",
+            "action": "on_status",
+            "bap_uri": "https://api.example-bap.com/beckn/",
+            "ttl": "PT30S",
+            "bpp_id": "api.unreserved-entry-pass.com",
+            "bpp_uri": "https://api.unreserved-entry-pass.com/beckn/"
+        },
+        "message": {
+            "order": {
+                "id": "01",
+                "status": "COMPLETED",
+                "items": [
+                    {
+                        "id": "I0",
+                        "descriptor": {
+                            "name": "Parent Item for Culture & Heritage",
+                            "code": "ABSTRACT",
+                            "short_desc": "Ticket for Qutab Minar",
+                            "long_desc": "This ticket grants entry to the Qutab Minar.",
+                            "images": [
+                                {
+                                    "url": "https://api.unreserved-entry-pass.com/sites/default/files/event/logo/event_logo_2.png",
+                                    "size_type": "xs"
+                                }
+                            ]
+                        },
+                        "location_ids": [
+                            "L1"
+                        ],
+                        "category_ids": [
+                            "C2"
+                        ],
+                        "time": {
+                            "label": "VALIDITY",
+                            "duration": "P2D"
+                        },
+                        "fulfillment_ids": [
+                            "F1"
+                        ],
+                        "tags": [
+                            {
+                                "descriptor": {
+                                    "code": "INCLUSIONS"
+                                },
+                                "list": [
+                                    {
+                                        "value": "water"
+                                    }
+                                ]
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "EXCLUSIONS"
+                                },
+                                "list": [
+                                    {
+                                        "value": "out side food"
+                                    },
+                                    {
+                                        "value": "photography"
+                                    }
+                                ]
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "INFO",
+                                    "name": "Info"
+                                },
+                                "display": false,
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "TNC_LINK",
+                                            "name": "Terms & Conditions"
+                                        },
+                                        "value": "https://api.unreserved-entry-pass/beckn/tnc.html"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "name": "What to pack"
+                                        },
+                                        "value": "Expect the weather to be very cold, so pack winter clothes. Trekking shoes are a must, without a trekking shoe, you will not be allowed to participate in the trek. Also, carry 2 torches per person along with a spare battery"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "I1",
+                        "descriptor": {
+                            "name": "Adult-Ticket Culture & Heritage Item",
+                            "code": "ENTRY_PASS",
+                            "short_desc": "Ticket for Qutab Minar",
+                            "long_desc": "This ticket grants entry to the Qutab Minar.",
+                            "images": [
+                                {
+                                    "url": "https://api.unreserved-entry-pass.com/sites/default/files/event/logo/event_logo_2.png",
+                                    "size_type": "xs"
+                                }
+                            ]
+                        },
+                        "parent_item_id": "I0",
+                        "location_ids": [
+                            "L1"
+                        ],
+                        "category_ids": [
+                            "C2"
+                        ],
+                        "price": {
+                            "currency": "INR",
+                            "value": "350"
+                        },
+                        "quantity": {
+                            "selected": {
+                                "count": 1
+                            }
+                        },
+                        "time": {
+                            "label": "VALIDITY",
+                            "duration": "P2D"
+                        },
+                        "fulfillment_ids": [
+                            "F1"
+                        ],
+                        "add_ons": [
+                            {
+                                "id": "A1",
+                                "descriptor": {
+                                    "name": "Audio Assistance"
+                                },
+                                "quantity": {
+                                    "selected": {
+                                        "count": 1
+                                    }
+                                },
+                                "price": {
+                                    "value": "100",
+                                    "currency": "INR"
+                                }
+                            }
+                        ],
+                        "tags": [
+                            {
+                                "descriptor": {
+                                    "code": "FARE_POLICY"
+                                },
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "MIN_AGE"
+                                        },
+                                        "value": "1"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "MAX_AGE"
+                                        },
+                                        "value": "70"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "GENDER"
+                                        },
+                                        "value": "MALE"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "NATIONALITY"
+                                        },
+                                        "value": "INDIAN"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "ADDITIONAL_DETAILS_REQUIRED"
+                                        },
+                                        "value": "TRUE"
+                                    }
+                                ]
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "INFO",
+                                    "name": "Info"
+                                },
+                                "display": false,
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "TNC_LINK",
+                                            "name": "Terms & Conditions"
+                                        },
+                                        "value": "https://api.unreserved-entry-pass/beckn/tnc.html"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "name": "What to pack"
+                                        },
+                                        "value": "Expect the weather to be very cold, so pack winter clothes. Trekking shoes are a must, without a trekking shoe, you will not be allowed to participate in the trek. Also, carry 2 torches per person along with a spare battery"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "I2",
+                        "descriptor": {
+                            "name": "Child-Ticket Culture & Heritage Item",
+                            "code": "ENTRY_PASS",
+                            "short_desc": "Ticket for Qutab Minar",
+                            "long_desc": "This ticket grants entry to the Qutab Minar.",
+                            "images": [
+                                {
+                                    "url": "https://api.unreserved-entry-pass.com/sites/default/files/event/logo/event_logo_2.png",
+                                    "size_type": "xs"
+                                }
+                            ]
+                        },
+                        "parent_item_id": "I0",
+                        "location_ids": [
+                            "L1"
+                        ],
+                        "category_ids": [
+                            "C2"
+                        ],
+                        "price": {
+                            "currency": "INR",
+                            "value": "150"
+                        },
+                        "quantity": {
+                            "selected": {
+                                "count": 1
+                            }
+                        },
+                        "time": {
+                            "label": "VALIDITY",
+                            "duration": "P2D"
+                        },
+                        "fulfillment_ids": [
+                            "F1"
+                        ],
+                        "add_ons": [
+                            {
+                                "id": "A1",
+                                "descriptor": {
+                                    "name": "Audio Assistance"
+                                },
+                                "quantity": {
+                                    "selected": {
+                                        "count": 1
+                                    }
+                                },
+                                "price": {
+                                    "value": "100",
+                                    "currency": "INR"
+                                }
+                            }
+                        ],
+                        "tags": [
+                            {
+                                "descriptor": {
+                                    "code": "FARE_POLICY"
+                                },
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "MIN_AGE"
+                                        },
+                                        "value": "1"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "MAX_AGE"
+                                        },
+                                        "value": "70"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "GENDER"
+                                        },
+                                        "value": "MALE"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "NATIONALITY"
+                                        },
+                                        "value": "INDIAN"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "code": "ADDITIONAL_DETAILS_REQUIRED"
+                                        },
+                                        "value": "TRUE"
+                                    }
+                                ]
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "INFO",
+                                    "name": "Info"
+                                },
+                                "display": false,
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "TNC_LINK",
+                                            "name": "Terms & Conditions"
+                                        },
+                                        "value": "https://api.unreserved-entry-pass/beckn/tnc.html"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "name": "What to pack"
+                                        },
+                                        "value": "Expect the weather to be very cold, so pack winter clothes. Trekking shoes are a must, without a trekking shoe, you will not be allowed to participate in the trek. Also, carry 2 torches per person along with a spare battery"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "I5",
+                        "location_ids": [
+                            "L1"
+                        ],
+                        "descriptor": {
+                            "name": "Add on item",
+                            "code": "ADD_ON",
+                            "images": [
+                                {
+                                    "url": "https://api.unreserved-entry-pass.com/sites/default/files/event/logo/event_logo_2.png",
+                                    "size_type": "xs"
+                                }
+                            ]
+                        },
+                        "parent_item_id": "I0",
+                        "price": {
+                            "currency": "INR",
+                            "value": "100"
+                        },
+                        "quantity": {
+                            "selected": {
+                                "count": 1
+                            }
+                        },
+                        "tags": [
+                            {
+                                "descriptor": {
+                                    "code": "INFO",
+                                    "name": "Info"
+                                },
+                                "display": false,
+                                "list": [
+                                    {
+                                        "descriptor": {
+                                            "code": "TNC_LINK",
+                                            "name": "Terms & Conditions"
+                                        },
+                                        "value": "https://api.unreserved-entry-pass/beckn/tnc.html"
+                                    },
+                                    {
+                                        "descriptor": {
+                                            "name": "What to pack"
+                                        },
+                                        "value": "Expect the weather to be very cold, so pack winter clothes. Trekking shoes are a must, without a trekking shoe, you will not be allowed to participate in the trek. Also, carry 2 torches per person along with a spare battery"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "billing": {
+                    "name": "John Doe",
+                    "email": "john.doe@example.com",
+                    "phone": "+91-9897867564"
+                },
+                "fulfillments": [
+                    {
+                        "id": "F1",
+                        "type": "VISIT",
+                        "state": {
+                            "descriptor": {
+                                "code": "COMPLETED"
+                            }
+                        },
+                        "stops": [
+                            {
+                                "type": "START",
+                                "id": "1",
+                                "instructions": {
+                                    "additional_desc": {
+                                        "url": "https://api.unreserved-entry-pass.com/sites/additional-info",
+                                        "content_type": "text/plain"
+                                    }
+                                },
+                                "time": {
+                                    "timestamp": "2024-06-28T05:00:16.000Z"
+                                },
+                                "authorization": {
+                                    "type": "QR",
+                                    "token": "iVBORw0KGgoAAAANSUhEUgAAAH0AAAB9AQAAAACn+1GIAAAApklEQVR4Xu2UMQ4EMQgD/QP+/0vK6zjsvayUMmavWxQpMAUBkwS12wcveAAkgNSCD3rR5Lkgoai3GUCMgWqbAEYR3HxAkZlzU/0MyBisYRsgI1ERFfcpBpA+ze6k56Cj7KTdXNigFWZvSOpsgqLfd18i2aAukXh9TXBNmdWt5gzA/oqzWkkN8HtA7G8CNOwYAiZt3wZixUfkA32OHNQq7Bxs9oI/gC/9fV8AVCkPjQAAAABJRU5ErkJggg==",
+                                    "valid_to": "2024-06-30T05:00:16.000Z",
+                                    "status": "CLAIMED"
+                                }
+                            }
+                        ],
+                        "agent": {
+                            "organization": {
+                                "contact": {
+                                    "phone": "+91-9999999999",
+                                    "email": "john.doe@example.com"
+                                }
+                            }
+                        },
+                        "vehicle": {
+                            "category": "SITE"
+                        }
+                    }
+                ],
+                "provider": {
+                    "id": "P1",
+                    "descriptor": {
+                        "name": "Unreserved Entry Pass",
+                        "images": [
+                            {
+                                "url": "https://api.unreserved-entry-pass.com/sites/default/files/event/logo/event_logo_2.png",
+                                "size_type": "xs"
+                            }
+                        ]
+                    },
+                    "locations": [
+                        {
+                            "id": "L1",
+                            "gps": "28.524596, 77.185577",
+                            "city": {
+                                "code": "std:011"
+                            },
+                            "descriptor": {
+                                "name": "Qutab Minar",
+                                "short_desc": "Seth Sarai, Mehrauli, New Delhi, Delhi. The Qutb Minar, also spelled Qutub Minar and Qutab Minar, is a minaret and \"victory tower\" that forms part of the Qutb complex",
+                                "additional_desc": {
+                                    "url": "https://api.unreserved-entry-pass.com/sites/additional-info",
+                                    "content_type": "text/plain"
+                                },
+                                "images": [
+                                    {
+                                        "url": "https://api.unreserved-entry-pass.com/sites/images/location.png",
+                                        "size_type": "md"
+                                    }
+                                ]
+                            },
+                            "rating": "5",
+                            "time": [
+                                {
+                                    "label": "OPERATIONAL_HOURS",
+                                    "days": "1,2,3,4,5,6,7",
+                                    "schedule": {
+                                        "holidays": [
+                                            "2026-01-26T00:00:00.000Z",
+                                            "2026-08-15T00:00:00.000Z"
+                                        ]
+                                    },
+                                    "range": {
+                                        "start": "2026-01-26T09:00:00Z",
+                                        "end": "2026-01-26T11:00:00Z"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "cancellation_terms": [
+                    {
+                        "cancellation_fee": {
+                            "percentage": "10"
+                        },
+                        "fulfillment_state": {
+                            "descriptor": {
+                                "code": "CONFIRMED"
+                            }
+                        },
+                        "cancel_by": {
+                            "label": "DURATION",
+                            "duration": "PT1H30M"
+                        },
+                        "cancellation_eligible": true
+                    },
+                    {
+                        "external_ref": {
+                            "mimetype": "text/html",
+                            "url": "https://api.unreserved-entry-pass.com/beckn/tnc.html"
+                        },
+                        "cancellation_eligible": true
+                    }
+                ],
+                "replacement_terms": [
+                    {
+                        "external_ref": {
+                            "mimetype": "text/html",
+                            "url": "https://api.unreserved-entry-pass.com/beckn/replacement.html"
+                        }
+                    }
+                ],
+                "quote": {
+                    "breakup": [
+                        {
+                            "title": "BASE_FARE",
+                            "item": {
+                                "id": "I1",
+                                "price": {
+                                    "currency": "INR",
+                                    "value": "350"
+                                },
+                                "quantity": {
+                                    "selected": {
+                                        "count": 1
+                                    }
+                                }
+                            },
+                            "price": {
+                                "currency": "INR",
+                                "value": "350"
+                            }
+                        },
+                        {
+                            "title": "BASE_FARE",
+                            "item": {
+                                "id": "I2",
+                                "price": {
+                                    "currency": "INR",
+                                    "value": "150"
+                                },
+                                "quantity": {
+                                    "selected": {
+                                        "count": 1
+                                    }
+                                }
+                            },
+                            "price": {
+                                "currency": "INR",
+                                "value": "150"
+                            }
+                        },
+                        {
+                            "title": "TAX",
+                            "price": {
+                                "currency": "INR",
+                                "value": "0"
+                            }
+                        },
+                        {
+                            "title": "ADD_ONS",
+                            "item": {
+                                "id": "I1",
+                                "add_ons": [
+                                    {
+                                        "id": "A1"
+                                    }
+                                ]
+                            },
+                            "price": {
+                                "currency": "INR",
+                                "value": "100"
+                            }
+                        },
+                        {
+                            "title": "ADD_ONS",
+                            "item": {
+                                "id": "I2",
+                                "add_ons": [
+                                    {
+                                        "id": "A1"
+                                    }
+                                ]
+                            },
+                            "price": {
+                                "currency": "INR",
+                                "value": "100"
+                            }
+                        },
+                        {
+                            "title": "ADD_ONS",
+                            "item": {
+                                "id": "I5"
+                            },
+                            "price": {
+                                "currency": "INR",
+                                "value": "100"
+                            }
+                        },
+                        {
+                            "title": "CONVENIENCE_FEE",
+                            "price": {
+                                "currency": "INR",
+                                "value": "0"
+                            }
+                        }
+                    ],
+                    "price": {
+                        "currency": "INR",
+                        "value": "800"
+                    }
+                },
+                "payments": [
+                    {
+                        "id": "PA1",
+                        "collected_by": "BAP",
+                        "status": "PAID",
+                        "type": "PRE-ORDER",
+                        "params": {
+                            "transaction_id": "61b4be7e-d85c-456a-99e5-ce3d83be135d",
+                            "amount": "800",
+                            "currency": "INR"
+                        }
+                    }
+                ],
+                "tags": [
+                    {
+                        "descriptor": {
+                            "code": "BAP_TERMS",
+                            "name": "BAP Terms of Engagement"
+                        },
+                        "display": false,
+                        "list": [
+                            {
+                                "descriptor": {
+                                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                                },
+                                "value": "1"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "BUYER_FINDER_FEES_TYPE"
+                                },
+                                "value": "percent"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "STATIC_TERMS"
+                                },
+                                "value": "https://api.example-bap.com/booking/terms"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "SETTLEMENT_BASIS"
+                                },
+                                "value": "INVOICE_RECEIPT"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "SETTLEMENT_WINDOW"
+                                },
+                                "value": "P30D"
+                            }
+                        ]
+                    },
+                    {
+                        "descriptor": {
+                            "code": "BPP_TERMS",
+                            "name": "BPP Terms of Engagement"
+                        },
+                        "display": false,
+                        "list": [
+                            {
+                                "descriptor": {
+                                    "code": "BUYER_FINDER_FEES_PERCENTAGE"
+                                },
+                                "value": "1"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "BUYER_FINDER_FEES_TYPE"
+                                },
+                                "value": "percent"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "STATIC_TERMS"
+                                },
+                                "value": "https://api.example-bap.com/booking/terms"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "MANDATORY_ARBITRATION"
+                                },
+                                "value": "true"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "COURT_JURISDICTION"
+                                },
+                                "value": "New Delhi"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "DELAY_INTEREST"
+                                },
+                                "value": "2.5 %"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "SETTLEMENT_AMOUNT"
+                                },
+                                "value": "7 INR"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "SETTLEMENT_TYPE"
+                                },
+                                "value": "upi"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "SETTLEMENT_TYPE"
+                                },
+                                "value": "upi"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "SETTLEMENT_BANK_CODE"
+                                },
+                                "value": "XXXXXXXX"
+                            },
+                            {
+                                "descriptor": {
+                                    "code": "SETTLEMENT_BANK_ACCOUNT_NUMBER"
+                                },
+                                "value": "xxxxxxxxxxxxxx"
+                            }
+                        ]
+                    }
+                ],
+                "created_at": "2024-06-26T04:53:26.000Z",
+                "updated_at": "2024-06-26T04:53:26.000Z"
+            }
+        }
+    }
+</script>

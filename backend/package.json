@@ -16,6 +16,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "@bull-board/api": "^8.6.1",
+    "@bull-board/express": "^8.6.1",
     "bullmq": "^5.12.12",
     "express": "^4.19.2",
     "ioredis": "^5.4.1",
